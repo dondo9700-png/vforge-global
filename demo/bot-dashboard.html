@@ -94,6 +94,7 @@
     .shell{grid-template-columns:1fr}
     aside{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px;border-right:0;border-bottom:1px solid var(--line);padding:12px 14px}
     nav.menu{flex-direction:row;flex-wrap:wrap;gap:6px}
+    nav.menu button{width:auto;padding:7px 10px;font-size:13px}
     .side-foot{display:none}
     .srv{display:none}
     .kpis{grid-template-columns:1fr 1fr}
@@ -289,7 +290,7 @@
     b.className='bar';
     b.style.height=(v/max*100)+'%';
     b.title='Day '+(i+1)+': '+v*4+' commands';
-    if(i%7===0){var s=document.createElement('span');s.textContent='Nov '+(19+i);b.appendChild(s);}
+    if(i%7===0){/* date labels come from .chart-foot */}
     chart.appendChild(b);
   });
 
