@@ -2,7 +2,7 @@
 
 English portfolio for VFORGE — an independent build studio working on Discord bots, landing pages, micro-SaaS tools and spreadsheet automation.
 
-Live: https://dondo9700-png.github.io/vforge-global/
+Live: https://vforge-global.vercel.app/
 
 ## Structure
 
