@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Northline Roofing — storm damage repairs &amp; roof replacement in 48 hours</title>
+<meta name="description" content="Sample landing page built by VFORGE: fixed-price roof repairs, 48-hour scheduling, written quote before any work starts." />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#fbf9f5;--ink:#171a1f;--ink-soft:#3d4450;--muted:#6b7280;--line:#e6e1d8;
+    --brand:#1f3d33;--brand-2:#2c5a4a;--cta:#e2673a;--cta-dark:#c9532a;--sand:#f1ece2;
+    --sans:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.62;letter-spacing:-0.008em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-0.03em}
+  p{margin:0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .demo-bar{background:#171a1f;color:#d7dbe3;font-size:12.5px;padding:8px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .demo-bar b{color:#fff}
+  .demo-bar a{color:#9fb3ff;font-weight:600}
+  header{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:66px}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-0.03em;font-size:17px;color:var(--brand)}
+  .logo i{width:26px;height:26px;border-radius:7px;background:var(--brand);display:inline-flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-size:14px;font-weight:700}
+  .head-in nav{display:flex;gap:22px;font-size:14px;color:var(--ink-soft)}
+  .head-in nav a:hover{color:var(--brand)}
+  .head-call{display:inline-flex;align-items:center;gap:8px;background:var(--cta);color:#fff;font-weight:600;font-size:14px;padding:10px 16px;border-radius:9px}
+  .head-call:hover{background:var(--cta-dark)}
+  .hero{padding:64px 0 54px;background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+  .hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--brand-2);background:#e9f0ec;border:1px solid #d3e2da;padding:6px 11px;border-radius:999px}
+  h1{font-size:clamp(2.1rem,4.4vw,3.3rem);margin:18px 0 0;color:var(--brand)}
+  h1 em{font-style:normal;color:var(--cta)}
+  .sub{color:var(--ink-soft);margin-top:16px;max-width:46ch;font-size:17px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:10px;font-weight:600;font-size:15.5px;border:1px solid transparent;cursor:pointer}
+  .btn-cta{background:var(--cta);color:#fff;box-shadow:0 12px 26px -14px rgba(226,103,58,.9)}
+  .btn-cta:hover{background:var(--cta-dark)}
+  .btn-line{border-color:#d8d2c6;color:var(--brand);background:#fff}
+  .btn-line:hover{border-color:var(--brand-2)}
+  .proof{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-size:13.5px;color:var(--muted)}
+  .proof span{display:flex;align-items:center;gap:7px}
+  .proof b{color:var(--brand)}
+  .quote-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 24px 22px;box-shadow:0 30px 60px -40px rgba(20,40,30,.5)}
+  .quote-card h3{font-size:18px;color:var(--brand)}
+  .quote-card p.note{color:var(--muted);font-size:13px;margin-top:5px}
+  .field{margin-top:12px}
+  .field label{display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin-bottom:5px}
+  .field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #ddd6c9;border-radius:8px;font:inherit;font-size:14.5px;background:#fdfcf9;color:var(--ink)}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(31,61,51,.25);border-color:var(--brand-2)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .quote-card .btn{width:100%;margin-top:16px}
+  .fine{font-size:11.5px;color:var(--muted);margin-top:10px;text-align:center}
+  .ok-msg{display:none;margin-top:14px;background:#e9f0ec;border:1px solid #cfe0d7;color:#1f3d33;border-radius:9px;padding:11px 13px;font-size:13.5px}
+  .ok-msg.show{display:block}
+  section.band{padding:56px 0}
+  .band-alt{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sect-head{max-width:640px}
+  .sect-head span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cta)}
+  .sect-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-top:10px;color:var(--brand)}
+  .sect-head p{color:var(--muted);margin-top:12px;font-size:15px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:22px}
+  .card i{display:inline-flex;width:34px;height:34px;border-radius:9px;background:#eef3f0;color:var(--brand);align-items:center;justify-content:center;font-style:normal;font-size:16px;margin-bottom:12px}
+  .card h3{font-size:16.5px;color:var(--brand)}
+  .card p{color:var(--muted);font-size:14px;margin-top:7px}
+  .card .price{margin-top:12px;font-weight:700;color:var(--ink);font-size:14.5px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;counter-reset:s}
+  .step{padding-left:0}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-size:11px;color:var(--cta);letter-spacing:.14em}
+  .step h3{font-size:16px;color:var(--brand);margin-top:6px}
+  .step p{color:var(--muted);font-size:14px;margin-top:6px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  .q{background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px}
+  .q p{font-size:14.5px;color:var(--ink-soft)}
+  .q b{display:block;margin-top:12px;font-size:13px;color:var(--brand)}
+  .q small{color:var(--muted);font-size:12px}
+  .stars{color:#e2673a;font-size:13px;letter-spacing:2px;margin-bottom:8px}
+  .cta-band{background:var(--brand);color:#fff;padding:52px 0}
+  .cta-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .cta-in h2{font-size:clamp(1.5rem,3vw,2rem);max-width:20ch}
+  .cta-in p{color:#c9dbd3;margin-top:10px;font-size:15px;max-width:46ch}
+  footer{background:#141a17;color:#a9b8b0;padding:34px 0;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  footer a{color:#d7e4dd}
+  .sticky-call{display:none}
+  @media (max-width:960px){
+    .hero-in{grid-template-columns:1fr;gap:28px}
+    .cards,.quotes,.steps{grid-template-columns:1fr}
+    .head-in nav{display:none}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .hero{padding:36px 0 30px}
+    h1{font-size:clamp(1.95rem,8.6vw,2.5rem)}
+    .actions .btn{width:100%}
+    .quote-card{padding:20px}
+    .head-call{display:none}
+    .sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(251,249,245,.97);border-top:1px solid var(--line)}
+    .sticky-call .btn{flex:1;padding:13px 12px;font-size:15px}
+    section.band{padding:42px 0}
+    .cta-band{padding:40px 0 66px}
+  }
+</style>
+</head>
+<body>
+<div class="demo-bar">
+  <span><b>Sample build</b> · fictional company, built by VFORGE to show a service landing page</span>
+  <a href="../index.html">← Back to portfolio</a>
+</div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="logo" href="#top"><i>N</i>Northline Roofing</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Get a quote</a>
+    </nav>
+    <a class="head-call" href="#quote">Free roof check</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">Storm season · 48-hour scheduling</span>
+        <h1>Storm damage fixed in <em>48 hours</em> — with the price agreed before we climb up.</h1>
+        <p class="sub">Licensed roofers for repairs, replacements and insurance paperwork. You get a written, fixed quote after a free inspection — no day-rate surprises, no "we found something else up there".</p>
+        <div class="actions">
+          <a class="btn btn-cta" href="#quote">Book a free roof check</a>
+          <a class="btn btn-line" href="#process">How it works</a>
+        </div>
+        <div class="proof">
+          <span><b>4.9/5</b> from 212 local reviews</span>
+          <span><b>10-year</b> workmanship warranty</span>
+          <span><b>Insurance</b> claims handled</span>
+        </div>
+      </div>
+
+      <form class="quote-card" id="quote" novalidate>
+        <h3>Free roof check</h3>
+        <p class="note">Takes 30 seconds. We reply the same working day.</p>
+        <div class="row2">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Alex Morgan" required /></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(555) 012-3456" required /></div>
+        </div>
+        <div class="field"><label for="addr">Property address</label><input id="addr" name="addr" type="text" placeholder="Street and number" /></div>
+        <div class="field"><label for="job">What needs looking at?</label>
+          <select id="job" name="job">
+            <option>Storm or hail damage</option>
+            <option>Leak or missing shingles</option>
+            <option>Full roof replacement</option>
+            <option>Gutter or flat roof</option>
+            <option>Not sure — please check</option>
+          </select>
+        </div>
+        <button class="btn btn-cta" type="submit">Request my free check</button>
+        <p class="fine">No obligation. We never sell your details.</p>
+        <div class="ok-msg" id="okMsg"><b>Demo only:</b> in the live build this sends the enquiry to the owner's inbox and calendar.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="services">
+    <div class="wrap">
+      <div class="sect-head">
+        <span>What we do</span>
+        <h2>Three jobs, three honest starting prices</h2>
+        <p>Prices are for the visit and the written quote. The final number is fixed in writing before any work starts.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><i>⛨</i><h3>Storm &amp; hail repair</h3><p>Emergency tarping, insurance photos and a repair schedule usually within two days of the call.</p><div class="price">Inspection free · repairs from $480</div></div>
+        <div class="card"><i>⌂</i><h3>Full replacement</h3><p>Strip, inspect the deck, new underlay and shingles. One crew, one price, a 10-year workmanship warranty.</p><div class="price">From $9,400 · 2–3 days on site</div></div>
+        <div class="card"><i>☂</i><h3>Leaks &amp; flat roofs</h3><p>Trace the leak instead of guessing, with a moisture report before we quote the fix.</p><div class="price">Trace &amp; report $180 · repairs from $320</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="process">
+    <div class="wrap">
+      <div class="sect-head">
+        <span>How it works</span>
+        <h2>You always know the next step</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Book the check</h3><p>Pick a two-hour window. We confirm by text the evening before.</p></div>
+        <div class="step"><h3>Written quote</h3><p>Photos, findings and a fixed price the same day. Nothing is ordered before you approve it.</p></div>
+        <div class="step"><h3>Work and warranty</h3><p>Crew on site, site cleaned, warranty and invoice in your inbox on the last day.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="reviews">
+    <div class="wrap">
+      <div class="sect-head">
+        <span>Reviews</span>
+        <h2>What neighbours say</h2>
+      </div>
+      <div class="quotes">
+        <div class="q"><div class="stars">★★★★★</div><p>"They found the leak in twenty minutes and quoted less than the first company did for the inspection alone."</p><b>Marta K.</b><small>Roof repair · Maple Street</small></div>
+        <div class="q"><div class="stars">★★★★★</div><p>"Insurance paperwork was the part I dreaded. They photographed everything and dealt with the adjuster."</p><b>Daniel R.</b><small>Full replacement · Hillside</small></div>
+        <div class="q"><div class="stars">★★★★☆</div><p>"Two days late because of rain, but they called to say so instead of leaving us guessing."</p><b>Priya S.</b><small>Storm damage · Riverside</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-in">
+      <div>
+        <h2>Roof leaking now?</h2>
+        <p>Book the free check and get a fixed price today. If it is an emergency, say so in the form and we call back first.</p>
+      </div>
+      <a class="btn btn-cta" href="#quote">Book a free roof check</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Northline Roofing · fictional company for a VFORGE demo build<br /><span style="font-size:12px;color:#7d8c85">Licence #000-000 · Mon–Sat 08:00–18:00</span></div>
+    <div><a href="../index.html">Built by VFORGE</a> · <a href="mailto:dondo9700@gmail.com">dondo9700@gmail.com</a></div>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="btn btn-cta" href="#quote">Free roof check</a>
+</div>
+
+<script>
+document.getElementById('quote').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name=document.getElementById('name'), phone=document.getElementById('phone');
+  if(!name.value.trim()||!phone.value.trim()){ (name.value.trim()?phone:name).focus(); return; }
+  document.getElementById('okMsg').classList.add('show');
+});
+</script>
+</body>
+</html>

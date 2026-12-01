@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demo/
+
+Sitemap: https://dondo9700-png.github.io/vforge-global/sitemap.xml

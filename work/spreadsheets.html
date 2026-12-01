@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Case: Excel &amp; Google Sheets systems that update themselves — VFORGE</title>
+<meta name="description" content="Daily production and defect auto-aggregation plus a multi-channel sales ledger: type the day's numbers once, charts, Pareto and summaries update themselves." />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#07080d" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" /><span>VFORGE<small>Build studio</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#live">Live demos</a>
+      <a href="../index.html#pricing">Pricing</a>
+      <a href="../index.html#faq">FAQ</a>
+    </nav>
+    <a class="head-cta" href="mailto:dondo9700@gmail.com?subject=Sheet%20dashboard%20project">Start a project</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="case-head">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All work</a>
+      <h1>Spreadsheet systems that stop eating the week</h1>
+      <p class="lede">Two workbooks built for people whose day ends with copying numbers between tabs. Both follow the same rule: the person types the day's figures once, and every chart, percentage and monthly summary updates itself — with nothing to remember and nothing to rebuild each month.</p>
+      <div class="case-meta">
+        <div><span>Type</span><b>Excel &amp; Sheets dashboards</b></div>
+        <div><span>Stack</span><b>Formulas · pivot-free summaries · validation</b></div>
+        <div><span>Build time</span><b>2–4 days</b></div>
+        <div><span>Status</span><b>Delivered, in daily use</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap case-body">
+    <section class="case-section">
+      <h2>Production &amp; defect auto-aggregation</h2>
+      <p>A factory floor logs output and defects by machine, every shift. The old file needed the supervisor to rebuild three charts at month end. The new one takes the day's row and produces the rest: daily output, defect rate per machine, a Pareto of defect types (the top three kinds were 75% of all defects) and a monthly report sheet that prints to A4.</p>
+      <figure class="shot">
+        <img src="../assets/shot-spreadsheet.png" alt="Excel dashboard with production and defect charts" />
+        <figcaption>Chart panel generated from the input sheet — the deliverable's own documentation, with client labels in Korean.</figcaption>
+      </figure>
+      <div class="two-col">
+        <div>
+          <h3>How it works</h3>
+          <ul class="bullets">
+            <li>One input sheet: date, machine, output, defect kind, defect count</li>
+            <li>Summary sheets read it with formulas — no pivot tables to refresh</li>
+            <li>Charts bound to the summary ranges, so they grow with the month</li>
+            <li>Drop-down validation for machines and defect kinds, so typos cannot split a category</li>
+          </ul>
+        </div>
+        <div>
+          <h3>What the tiers change</h3>
+          <ul class="bullets">
+            <li><b>Standard</b> — input sheet, daily totals, one chart set</li>
+            <li><b>Deluxe</b> — Pareto, per-machine defect rate, conditional formatting</li>
+            <li><b>Premium</b> — weekly summary, monthly A4 report, alert conditions when a rate crosses a threshold</li>
+          </ul>
+        </div>
+      </div>
+      <div class="result-box">
+        <div><b>1 row</b><span>typed per shift; everything else is derived</span></div>
+        <div><b>↓ 75%</b><span>of defects concentrated in 3 kinds — visible at a glance</span></div>
+        <div><b>A4</b><span>monthly report generated, not assembled by hand</span></div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <h2>Multi-channel sales ledger</h2>
+      <p>The second build tracks daily revenue across three sales channels — marketplace, direct site and offline — with cost and margin per line. The owner records the day's sales and the ledger produces the day's total, the month-to-date, the best channel and the margin, then feeds a small trend chart so a bad week is visible before the month closes.</p>
+      <ul class="bullets" style="margin-top:16px">
+        <li>One row per sale: date, channel, item, quantity, price, cost</li>
+        <li>Channel totals and margin computed by formula, never by hand</li>
+        <li>Month-to-date block that rolls over without editing anything</li>
+        <li>Conditional formatting marks a day below target and a negative margin line</li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <h2>Handover, because a broken formula used to mean a phone call</h2>
+      <p>Every sheet ships with a one-page note: which cells to fill, which cells not to touch, how to add a month, and what to check first when a total looks wrong. It also carries the known limit — a formula cannot see a row that was typed into the wrong month — so the fix is a visible check, not a promise.</p>
+      <p style="margin-top:14px">Where a sheet is doing the job of a database, I say so and suggest the smaller change that actually holds: a separate input tab, a form, or a script. Selling a bigger spreadsheet is easier; selling the right one is why clients come back.</p>
+      <div class="next-cta">
+        <div>
+          <h3>Have a sheet that eats your Friday?</h3>
+          <p>Starter $40 · standard $95 · pro $190 with monthly reporting.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:dondo9700@gmail.com?subject=Sheet%20dashboard%20project&amp;body=What%20the%20sheet%20should%20do%3A%0AExcel%20or%20Google%20Sheets%3A%0AWho%20fills%20it%20in%3A">Send me the file</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand"><img src="../assets/logo.svg" alt="" /><p>VFORGE — independent build studio.<br />Bots, pages, sheets. Handed over properly.</p></div>
+      <div class="foot-links"><a href="../index.html#work">Work</a><a href="../index.html#pricing">Pricing</a><a href="mailto:dondo9700@gmail.com">Email</a></div>
+    </div>
+    <p class="legal">© 2026 VFORGE.</p>
+  </div>
+</footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

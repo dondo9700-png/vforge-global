@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Case: micro-SaaS tools shipped and public — ListingKit &amp; EpisodeCheck · VFORGE</title>
+<meta name="description" content="Two small products built end-to-end: ListingKit (listing title diagnosis + six thumbnail variants) and EpisodeCheck (episode QA for web fiction), both live and server-free." />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#07080d" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" /><span>VFORGE<small>Build studio</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#live">Live demos</a>
+      <a href="../index.html#pricing">Pricing</a>
+      <a href="../index.html#faq">FAQ</a>
+    </nav>
+    <a class="head-cta" href="mailto:dondo9700@gmail.com?subject=Tool%20build">Start a project</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="case-head">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All work</a>
+      <h1>Small tools, shipped for real: ListingKit and EpisodeCheck</h1>
+      <p class="lede">Two micro-SaaS products built from idea to public URL, each solving a narrow problem for a specific kind of seller or writer. Both run with no server and no monthly bill — the whole app is one file the browser can run offline.</p>
+      <div class="case-meta">
+        <div><span>Type</span><b>Web app + Chrome extension</b></div>
+        <div><span>Stack</span><b>Vanilla JS · Canvas · MV3</b></div>
+        <div><span>Hosting cost</span><b>$0 / month</b></div>
+        <div><span>Status</span><b>Both live and free to try</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap case-body">
+    <section class="case-section">
+      <h2>ListingKit — a listing doctor for marketplace sellers</h2>
+      <p>Sellers on marketplaces get rejected or buried for reasons they cannot see: a title over the character limit, a banned phrase, the keyword in the wrong position. ListingKit scores a title out of 100, explains every deduction, and generates the thumbnail set the listing needs.</p>
+      <figure class="shot">
+        <img src="../assets/shot-listingkit.png" alt="ListingKit app screen" />
+        <figcaption>Title diagnosis, review checklist and thumbnail studio in one page.</figcaption>
+      </figure>
+      <div class="two-col">
+        <div>
+          <h3>What it does</h3>
+          <ul class="bullets">
+            <li>Character-limit scoring per platform, with a banned-phrase dictionary of 46 entries</li>
+            <li>Five recommended title patterns generated from the seller's own keywords</li>
+            <li>Six thumbnail formats rendered on canvas, exported as PNG or a ZIP</li>
+            <li>A 12-point review checklist with weighted scoring</li>
+          </ul>
+        </div>
+        <div>
+          <h3>How it is built</h3>
+          <ul class="bullets">
+            <li>One HTML file: CSS, JS and subset fonts inlined (~900 KB)</li>
+            <li>Works offline and from a local file, no build step for the buyer</li>
+            <li>Licence keys signed with HMAC-SHA256 and verified in the browser</li>
+            <li>41-point end-to-end test covering diagnosis, thumbnails, downloads and mobile</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:20px"><a class="btn btn-primary" href="https://dondo9700-png.github.io/listingkit/" target="_blank" rel="noopener">Open ListingKit ↗</a></p>
+    </section>
+
+    <section class="case-section">
+      <h2>EpisodeCheck — a pre-publish check for fiction writers</h2>
+      <p>Writers publish episode by episode, and the mistakes that cost readers are boring ones: a character's name spelled two ways, the same phrase three times in a paragraph, a timeline that slips. EpisodeCheck reads a pasted episode and reports those, plus length and dialogue ratio, before publishing.</p>
+      <figure class="shot">
+        <img src="../assets/shot-episodecheck.png" alt="EpisodeCheck report screen" />
+        <figcaption>Episode report: length, dialogue ratio, name variants, repeated phrases and punctuation warnings.</figcaption>
+      </figure>
+      <div class="two-col">
+        <div>
+          <h3>Two delivery surfaces</h3>
+          <ul class="bullets">
+            <li>Web app: paste an episode, get the full report</li>
+            <li>Chrome extension (Manifest V3) with a side panel that reads the writing editor</li>
+            <li>Read-only by design — it never writes into the platform editor</li>
+            <li>Free tier gives one full check so the value is provable</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Details that mattered</h3>
+          <ul class="bullets">
+            <li>Name-variant detection strips Korean particles and allows an edit distance of one</li>
+            <li>Shared analysis engine between the web app and the extension</li>
+            <li>Graceful fallback when a platform changes its editor DOM</li>
+            <li>97-point end-to-end test across app, extension and engine</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:20px"><a class="btn btn-primary" href="https://dondo9700-png.github.io/episodecheck/" target="_blank" rel="noopener">Open EpisodeCheck ↗</a></p>
+    </section>
+
+    <section class="case-section">
+      <h2>Why this matters for your project</h2>
+      <p>Both products are the same skill a custom build needs: turn a fuzzy complaint into a small, testable tool, ship it, and keep it running without an operations team. If you need an internal tool, a client-facing calculator or a Chrome extension, this is the pattern I use — small surface, no server bill, tests that prove the thing works before it goes out.</p>
+      <div class="next-cta">
+        <div>
+          <h3>Have a tool in mind?</h3>
+          <p>Internal tools, calculators and extensions are quoted per scope; most start around $150.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:dondo9700@gmail.com?subject=Tool%20build&amp;body=What%20the%20tool%20should%20do%3A%0AWho%20uses%20it%3A%0ADeadline%3A">Describe the tool</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand"><img src="../assets/logo.svg" alt="" /><p>VFORGE — independent build studio.<br />Bots, pages, sheets. Handed over properly.</p></div>
+      <div class="foot-links"><a href="../index.html#work">Work</a><a href="../index.html#pricing">Pricing</a><a href="mailto:dondo9700@gmail.com">Email</a></div>
+    </div>
+    <p class="legal">© 2026 VFORGE.</p>
+  </div>
+</footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
