@@ -82,7 +82,7 @@ ul{margin:0;padding:0;list-style:none}
 .hero-shot .cap{display:flex;justify-content:space-between;align-items:center;gap:10px;
   padding:9px 12px;border-top:1px solid var(--line-soft);background:var(--surface);font-size:11.5px;color:var(--muted)}
 .hero-shot .cap b{color:var(--ink-soft);font-weight:600}
-.hero-float{position:absolute;left:-18px;bottom:-18px;background:var(--surface);border:1px solid var(--line);
+.hero-float{position:absolute;left:-18px;top:-16px;background:var(--surface);border:1px solid var(--line);
   border-radius:12px;padding:10px 13px;display:flex;align-items:center;gap:9px;font-size:12.5px;
   box-shadow:0 20px 40px -24px #000}
 .hero-float .dot{flex:0 0 auto}
